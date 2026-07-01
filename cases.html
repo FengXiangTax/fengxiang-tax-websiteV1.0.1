@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>案例中心 - 烽享财税</title>
+  <meta name="description" content="烽享财税客户案例展示，涵盖灵活用工合规、数电发票、工商财税、税务咨询等成功案例。">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .page-hero {
+      padding-top: calc(var(--header-height) + 60px);
+      padding-bottom: 60px;
+      background: linear-gradient(135deg, var(--primary-bg) 0%, #FFFFFF 100%);
+      text-align: center;
+    }
+    .page-hero h1 { font-size: 36px; font-weight: 700; margin-bottom: 12px; }
+    .page-hero h1 .highlight { color: var(--primary); }
+    .page-hero p { font-size: 16px; color: var(--text-secondary); }
+    .cases-filter { padding: 40px 0 0; }
+    .filter-tabs { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+    .filter-tab {
+      padding: 8px 24px; font-size: 14px; font-weight: 600;
+      border: 2px solid var(--border-color); border-radius: 30px;
+      background: var(--bg-white); color: var(--text-secondary);
+      cursor: pointer; transition: var(--transition);
+    }
+    .filter-tab:hover,
+    .filter-tab.active {
+      border-color: var(--primary); color: var(--primary);
+      background: var(--primary-bg);
+    }
+    .cases-section { padding: 40px 0 80px; }
+    .cases-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+    .case-card {
+      background: var(--bg-white);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      transition: var(--transition);
+    }
+    .case-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+      border-color: var(--primary-light);
+    }
+    .case-card-image {
+      height: 180px;
+      background: var(--bg-light);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--text-light);
+      font-size: 13px;
+    }
+    .case-card-body { padding: 24px; }
+    .case-tag {
+      display: inline-block;
+      font-size: 12px; font-weight: 600;
+      color: var(--primary); background: var(--primary-bg);
+      padding: 3px 10px; border-radius: 12px;
+      margin-bottom: 12px;
+    }
+    .case-card-body h3 {
+      font-size: 16px; font-weight: 700;
+      margin-bottom: 8px; line-height: 1.5;
+    }
+    .case-card-body p {
+      font-size: 14px; color: var(--text-secondary);
+      line-height: 1.7; margin-bottom: 16px;
+    }
+    .case-meta {
+      display: flex; justify-content: space-between;
+      font-size: 13px; color: var(--text-light);
+      padding-top: 12px; border-top: 1px solid var(--border-color);
+    }
+    @media (max-width: 1024px) {
+      .cases-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 768px) {
+      .cases-grid { grid-template-columns: 1fr; }
+      .page-hero h1 { font-size: 28px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="site-header" id="header">
+    <div class="header-inner">
+      <a href="/" class="logo">
+        <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M18 2L31 9.5V24.5L18 32L5 24.5V9.5L18 2Z" fill="#FF8C00" opacity="0.15"/>
+          <path d="M18 2L31 9.5V24.5L18 32L5 24.5V9.5L18 2Z" stroke="#FF8C00" stroke-width="1.5"/>
+          <path d="M18 10C14.5 10 12 12.5 12 16C12 19.5 14.5 22 18 22C21.5 22 24 19.5 24 16C24 12.5 21.5 10 18 10Z" fill="#FF8C00"/>
+          <path d="M14 16H22" stroke="white" stroke-width="1.2"/><path d="M14 14H22" stroke="white" stroke-width="1.2"/><path d="M14 18H22" stroke="white" stroke-width="1.2"/>
+        </svg>
+        烽享<span>财税</span>
+      </a>
+      <nav class="main-nav">
+        <a href="index.html">首页</a>
+        <a href="about.html">关于我们</a>
+        <a href="services.html">业务板块</a>
+        <a href="cases.html" class="active">案例中心</a>
+        <a href="news.html">新闻动态</a>
+        <a href="contact.html">联系我们</a>
+      </nav>
+      <div class="header-cta">
+        <a href="tel:15217609018" class="btn-phone">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+          152-1760-9018
+        </a>
+        <a href="contact.html" class="btn-primary">免费咨询</a>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-label="菜单"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+  <div class="mobile-nav" id="mobileNav">
+    <a href="index.html">首页</a><a href="about.html">关于我们</a><a href="services.html">业务板块</a><a href="cases.html" class="active">案例中心</a><a href="news.html">新闻动态</a><a href="contact.html">联系我们</a>
+    <div class="mobile-cta"><a href="tel:15217609018" class="btn-primary" style="justify-content:center;">电话咨询</a></div>
+  </div>
+
+  <section class="page-hero">
+    <div class="container">
+      <h1>客户<span class="highlight">案例</span></h1>
+      <p>真实客户反馈，见证烽享财税专业服务价值</p>
+    </div>
+  </section>
+
+  <section class="cases-filter">
+    <div class="container">
+      <div class="filter-tabs">
+        <button class="filter-tab active" data-filter="all">全部案例</button>
+        <button class="filter-tab" data-filter="flexible">灵活用工</button>
+        <button class="filter-tab" data-filter="invoice">数电发票</button>
+        <button class="filter-tab" data-filter="business">工商财税</button>
+        <button class="filter-tab" data-filter="tax">税务咨询</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="cases-section">
+    <div class="container">
+      <div class="cases-grid">
+
+        <div class="case-card fade-up" data-category="flexible">
+          <div class="case-card-image">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+          </div>
+          <div class="case-card-body">
+            <span class="case-tag">灵活用工</span>
+            <h3>某物流平台灵活用工合规改造</h3>
+            <p>为日单量超10万的物流平台搭建灵活用工合规体系，覆盖全国12个税地，年度合规节支超300万元。</p>
+            <div class="case-meta">
+              <span>物流行业</span>
+              <span>2025年</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="case-card fade-up" data-category="flexible">
+          <div class="case-card-image">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M23 7l-7 5 7 5V7z"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg>
+          </div>
+          <div class="case-card-body">
+            <span class="case-tag">灵活用工</span>
+            <h3>头部MCN机构灵活用工方案</h3>
+            <p>为粉丝量过亿的MCN机构定制灵活用工方案，解决主播、达人结算合规问题，降低企业税负约25%。</p>
+            <div class="case-meta">
+              <span>直播行业</span>
+              <span>2025年</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="case-card fade-up" data-category="invoice">
+          <div class="case-card-image">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+          </div>
+          <div class="case-card-body">
+            <span class="case-tag">数电发票</span>
+            <h3>连锁零售企业数电发票改造</h3>
+            <p>为拥有200+门店的连锁零售企业完成数电发票系统对接，日均开票量达5000+张，零差错运行。</p>
+            <div class="case-meta">
+              <span>零售行业</span>
+              <span>2025年</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="case-card fade-up" data-category="business">
+          <div class="case-card-image">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 21h18M3 7v1a3 3 0 006 0V7m0 1a3 3 0 006 0V7m0 1a3 3 0 006 0V7H3l2-4h14l2 4"/></svg>
+          </div>
+          <div class="case-card-body">
+            <span class="case-tag">工商财税</span>
+            <h3>跨境电商公司全套工商注册</h3>
+            <p>为跨境电商团队在广州、深圳、杭州三地完成公司注册、银行开户、税务登记全流程代办，最快3天拿照。</p>
+            <div class="case-meta">
+              <span>跨境电商</span>
+              <span>2025年</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="case-card fade-up" data-category="business">
+          <div class="case-card-image">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+          </div>
+          <div class="case-card-body">
+            <span class="case-tag">工商财税</span>
+            <h3>科技公司代理记账与软著申请</h3>
+            <p>为一家AI创业公司提供代理记账+软著申请一站式服务，半年内成功申请软件著作权5项。</p>
+            <div class="case-meta">
+              <span>科技行业</span>
+              <span>2025年</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="case-card fade-up" data-category="tax">
+          <div class="case-card-image">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <div class="case-card-body">
+            <span class="case-tag">税务咨询</span>
+            <h3>金税四期下某集团税务合规整改</h3>
+            <p>协助某集团完成金税四期切换前的税务合规自查与整改，消除历史涉税风险点18个，顺利通过税务评估。</p>
+            <div class="case-meta">
+              <span>集团企业</span>
+              <span>2025年</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="case-card fade-up" data-category="tax">
+          <div class="case-card-image">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <div class="case-card-body">
+            <span class="case-tag">税务咨询</span>
+            <h3>电商企业税务稽查应对方案</h3>
+            <p>为一家GMV超2亿的电商企业提供税务稽查应对方案，协助完成自查补税，避免行政处罚。</p>
+            <div class="case-meta">
+              <span>电商行业</span>
+              <span>2024年</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="case-card fade-up" data-category="flexible">
+          <div class="case-card-image">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M16.24 7.76a6 6 0 010 8.49m-8.48-.01a6 6 0 010-8.49"/></svg>
+          </div>
+          <div class="case-card-body">
+            <span class="case-tag">灵活用工</span>
+            <h3>在线教育平台讲师结算合规</h3>
+            <p>为在线教育机构设计讲师灵活用工结算方案，覆盖全国300+兼职讲师，个税合规申报零差错。</p>
+            <div class="case-meta">
+              <span>教育行业</span>
+              <span>2024年</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="case-card fade-up" data-category="invoice">
+          <div class="case-card-image">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+          </div>
+          <div class="case-card-body">
+            <span class="case-tag">数电发票</span>
+            <h3>物业服务企业数电发票落地</h3>
+            <p>为覆盖10城的物业集团部署数电发票系统，月均开票量8000+，实现电子发票自动开具与归档。</p>
+            <div class="case-meta">
+              <span>物业服务</span>
+              <span>2024年</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-section">
+    <div class="container">
+      <h2>想成为我们的下一个成功案例？</h2>
+      <p>立即联系我们，获取专属财税解决方案</p>
+      <a href="contact.html" class="btn-white">
+        免费咨询
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="/" class="logo">
+            <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M18 2L31 9.5V24.5L18 32L5 24.5V9.5L18 2Z" fill="#FF8C00" opacity="0.15"/>
+              <path d="M18 2L31 9.5V24.5L18 32L5 24.5V9.5L18 2Z" stroke="#FF8C00" stroke-width="1.5"/>
+            </svg>
+            烽享<span>财税</span>
+          </a>
+          <p>广东烽享联动信息科技有限公司<br>专注企业全生命周期一站式财税综合服务</p>
+        </div>
+        <div class="footer-col"><h4>业务板块</h4><a href="service-flexible.html">灵活用工合规</a><a href="service-invoice.html">数电发票</a><a href="service-business.html">工商财税</a><a href="service-tax.html">税务咨询</a></div>
+        <div class="footer-col"><h4>关于烽享</h4><a href="about.html">公司介绍</a><a href="cases.html">案例中心</a><a href="news.html">新闻动态</a></div>
+        <div class="footer-col"><h4>联系我们</h4><a href="tel:15217609018">152-1760-9018</a><a href="contact.html">在线咨询</a><a href="#">广州番禺</a></div>
+      </div>
+      <div class="footer-bottom">
+        <div>&copy; 2023-2026 烽享财税 FengXiangTax. All Rights Reserved.</div>
+        <div><a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">粤ICP备2024339069号</a> | <a href="https://beian.mps.gov.cn/" target="_blank" rel="noopener">粤公网安备44010602011937号</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script>
+    // Cases filter functionality
+    document.addEventListener('DOMContentLoaded', function() {
+      var filterTabs = document.querySelectorAll('.filter-tab');
+      var caseCards = document.querySelectorAll('.case-card');
+
+      filterTabs.forEach(function(tab) {
+        tab.addEventListener('click', function() {
+          filterTabs.forEach(function(t) { t.classList.remove('active'); });
+          tab.classList.add('active');
+          var filter = tab.getAttribute('data-filter');
+
+          caseCards.forEach(function(card) {
+            if (filter === 'all' || card.getAttribute('data-category') === filter) {
+              card.style.display = '';
+            } else {
+              card.style.display = 'none';
+            }
+          });
+        });
+      });
+    });
+  </script>
+</body>
+</html>

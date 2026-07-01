@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>联系我们 - 烽享财税</title>
+  <meta name="description" content="联系烽享财税，获取免费财税合规咨询。电话：152-1760-9018">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .page-hero {
+      padding-top: calc(var(--header-height) + 60px);
+      padding-bottom: 60px;
+      background: linear-gradient(135deg, var(--primary-bg) 0%, #FFFFFF 100%);
+      text-align: center;
+    }
+    .page-hero h1 { font-size: 36px; font-weight: 700; margin-bottom: 12px; }
+    .page-hero h1 .highlight { color: var(--primary); }
+    .page-hero p { font-size: 16px; color: var(--text-secondary); }
+    .contact-section { padding: 80px 0; }
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: start;
+    }
+    .contact-info h2 { font-size: 28px; font-weight: 700; margin-bottom: 16px; }
+    .contact-info h2 .highlight { color: var(--primary); }
+    .contact-info > p { font-size: 15px; color: var(--text-secondary); margin-bottom: 32px; line-height: 1.8; }
+    .info-list { display: flex; flex-direction: column; gap: 24px; }
+    .info-item { display: flex; gap: 16px; align-items: flex-start; }
+    .info-icon {
+      width: 48px; height: 48px; flex-shrink: 0;
+      background: var(--primary-bg); border-radius: var(--radius-md);
+      display: flex; align-items: center; justify-content: center;
+      color: var(--primary);
+    }
+    .info-item h4 { font-size: 15px; font-weight: 600; margin-bottom: 4px; }
+    .info-item p { font-size: 14px; color: var(--text-secondary); }
+    .info-item a { color: var(--primary); font-weight: 600; }
+    .qr-cards { display: flex; gap: 16px; margin-top: 32px; }
+    .qr-card {
+      flex: 1; padding: 20px; background: var(--bg-light);
+      border-radius: var(--radius-md); text-align: center;
+    }
+    .qr-card .qr-placeholder {
+      width: 120px; height: 120px; margin: 0 auto 12px;
+      background: var(--bg-white); border: 1px dashed var(--border-color);
+      border-radius: var(--radius-sm);
+      display: flex; align-items: center; justify-content: center;
+      color: var(--text-light); font-size: 12px;
+    }
+    .qr-card p { font-size: 13px; color: var(--text-secondary); }
+    .form-card {
+      background: var(--bg-white); border: 1px solid var(--border-color);
+      border-radius: var(--radius-lg); padding: 40px;
+      box-shadow: var(--shadow-md);
+    }
+    .form-card h3 { font-size: 20px; font-weight: 700; margin-bottom: 8px; }
+    .form-card > p { font-size: 14px; color: var(--text-secondary); margin-bottom: 28px; }
+    @media (max-width: 768px) {
+      .contact-grid { grid-template-columns: 1fr; }
+      .qr-cards { flex-direction: column; }
+      .form-card { padding: 24px; }
+      .page-hero h1 { font-size: 28px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header" id="header">
+    <div class="header-inner">
+      <a href="/" class="logo">
+        <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M18 2L31 9.5V24.5L18 32L5 24.5V9.5L18 2Z" fill="#FF8C00" opacity="0.15"/>
+          <path d="M18 2L31 9.5V24.5L18 32L5 24.5V9.5L18 2Z" stroke="#FF8C00" stroke-width="1.5"/>
+          <path d="M18 10C14.5 10 12 12.5 12 16C12 19.5 14.5 22 18 22C21.5 22 24 19.5 24 16C24 12.5 21.5 10 18 10Z" fill="#FF8C00"/>
+          <path d="M14 16H22" stroke="white" stroke-width="1.2"/><path d="M14 14H22" stroke="white" stroke-width="1.2"/><path d="M14 18H22" stroke="white" stroke-width="1.2"/>
+        </svg>
+        烽享<span>财税</span>
+      </a>
+      <nav class="main-nav">
+        <a href="index.html">首页</a>
+        <a href="about.html">关于我们</a>
+        <a href="services.html">业务板块</a>
+        <a href="cases.html">案例中心</a>
+        <a href="news.html">新闻动态</a>
+        <a href="contact.html" class="active">联系我们</a>
+      </nav>
+      <div class="header-cta">
+        <a href="tel:15217609018" class="btn-phone">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+          152-1760-9018
+        </a>
+        <a href="contact.html" class="btn-primary">免费咨询</a>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-label="菜单">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+  <div class="mobile-nav" id="mobileNav">
+    <a href="index.html">首页</a><a href="about.html">关于我们</a><a href="services.html">业务板块</a><a href="cases.html">案例中心</a><a href="news.html">新闻动态</a><a href="contact.html" class="active">联系我们</a>
+    <div class="mobile-cta"><a href="tel:15217609018" class="btn-primary" style="justify-content:center;">电话咨询</a></div>
+  </div>
+
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <div class="container">
+      <h1>联系<span class="highlight">我们</span></h1>
+      <p>获取专属财税合规方案，让专业的人做专业的事</p>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact-section">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h2>我们随时为您<span class="highlight">服务</span></h2>
+          <p>无论是工商注册、代理记账，还是灵活用工合规、税务咨询，我们的专业团队随时为您提供一对一咨询服务。</p>
+          <div class="info-list">
+            <div class="info-item">
+              <div class="info-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+              </div>
+              <div>
+                <h4>电话咨询</h4>
+                <p><a href="tel:15217609018">152-1760-9018</a></p>
+              </div>
+            </div>
+            <div class="info-item">
+              <div class="info-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <h4>公司地址</h4>
+                <p>广东省广州市番禺区</p>
+              </div>
+            </div>
+            <div class="info-item">
+              <div class="info-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </div>
+              <div>
+                <h4>微信公众号</h4>
+                <p>烽享财税（ID: wx1247cfc42fc75fff）</p>
+              </div>
+            </div>
+            <div class="info-item">
+              <div class="info-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              </div>
+              <div>
+                <h4>工作时间</h4>
+                <p>周一至周五 9:00 - 18:00</p>
+              </div>
+            </div>
+          </div>
+          <div class="qr-cards">
+            <div class="qr-card">
+              <div class="qr-placeholder">微信客服二维码</div>
+              <p>微信扫码加好友</p>
+            </div>
+            <div class="qr-card">
+              <div class="qr-placeholder">公众号二维码</div>
+              <p>关注烽享财税</p>
+            </div>
+          </div>
+        </div>
+        <div class="form-card">
+          <h3>在线留言</h3>
+          <p>填写以下信息，我们将在1个工作日内与您联系</p>
+          <form id="contactForm" class="contact-form">
+            <div class="form-group">
+              <label for="name">姓名 *</label>
+              <input type="text" id="name" name="name" placeholder="请输入您的姓名" required>
+            </div>
+            <div class="form-group">
+              <label for="phone">联系电话 *</label>
+              <input type="tel" id="phone" name="phone" placeholder="请输入您的手机号" required>
+            </div>
+            <div class="form-group">
+              <label for="company">企业名称</label>
+              <input type="text" id="company" name="company" placeholder="请输入企业名称">
+            </div>
+            <div class="form-group">
+              <label for="service">咨询业务</label>
+              <select id="service" name="service">
+                <option value="">请选择咨询业务</option>
+                <option value="flexible">灵活用工合规</option>
+                <option value="invoice">数电发票</option>
+                <option value="business">工商财税</option>
+                <option value="tax">税务咨询</option>
+                <option value="other">其他</option>
+              </select>
+            </div>
+            <div class="form-group full-width">
+              <label for="message">补充说明</label>
+              <textarea id="message" name="message" placeholder="请简要描述您的需求" rows="4"></textarea>
+            </div>
+            <div class="full-width">
+              <button type="submit" class="btn-primary" style="width:100%;justify-content:center;">
+                提交咨询
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="/" class="logo">
+            <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M18 2L31 9.5V24.5L18 32L5 24.5V9.5L18 2Z" fill="#FF8C00" opacity="0.15"/>
+              <path d="M18 2L31 9.5V24.5L18 32L5 24.5V9.5L18 2Z" stroke="#FF8C00" stroke-width="1.5"/>
+            </svg>
+            烽享<span>财税</span>
+          </a>
+          <p>广东烽享联动信息科技有限公司<br>专注企业全生命周期一站式财税综合服务</p>
+        </div>
+        <div class="footer-col"><h4>业务板块</h4><a href="service-flexible.html">灵活用工合规</a><a href="service-invoice.html">数电发票</a><a href="service-business.html">工商财税</a><a href="service-tax.html">税务咨询</a></div>
+        <div class="footer-col"><h4>关于烽享</h4><a href="about.html">公司介绍</a><a href="cases.html">案例中心</a><a href="news.html">新闻动态</a></div>
+        <div class="footer-col"><h4>联系我们</h4><a href="tel:15217609018">152-1760-9018</a><a href="contact.html">在线咨询</a><a href="#">广州番禺</a></div>
+      </div>
+      <div class="footer-bottom">
+        <div>&copy; 2023-2026 烽享财税 FengXiangTax. All Rights Reserved.</div>
+        <div><a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">粤ICP备2024339069号</a> | <a href="https://beian.mps.gov.cn/" target="_blank" rel="noopener">粤公网安备44010602011937号</a></div>
+      </div>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
